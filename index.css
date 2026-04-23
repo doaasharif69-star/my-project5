@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.youtube{
+    position: relative;
+    top: 1px;
+    margin-left: 40px;
+}
+
+button{
+    background-color: rgba(209, 206, 206, 0.204);
+    border-radius: 20px;
+    padding: 5px;
+    width: 100px;
+    height: 30px;
+    text-align: center;
+    position: relative;
+    top: -48px;
+    margin-left: 1230px;
+}
+
+.voice{
+    background-color: rgba(209, 206, 206, 0.204);
+    border-radius: 20px;
+    padding: 5px;
+    width: 40px;
+    height: 30px;
+    text-align: center;
+    position: relative;
+    top: -47px;
+    margin-left: -350px;
+}
+
+.bell{
+    position: relative;
+    top: -95px;
+    margin-left: 1350px;
+}
+
+.search{
+    position: relative;
+    top: -193px;
+    margin-left: 880px;
+    width: 40%;
+   
+}
+
+nav{
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+    overflow-x: auto;
+    position: relative;
+    top: -120px;
+    margin-left: 50px;
+}
+
+.sidebar{
+    width: 200px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    top: -150px;
+}
+
+.class{
+    position: relative;
+    top: -20px;
+}
+
+.details{
+    position: relative;
+    bottom: 580px;
+    margin-left: 1410px;
+}
+
+.cards{
+    width: 400px;
+    cursor: pointer;
+    bottom: 100px;
+}
+
+.cards img{
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 12px;
+}
+
+.cards figcaption h4{
+     margin: 0 0 4px 0;
+     font-size: 15px;
+     font-weight: bold;
+}
+
+.cards figcaption p, .cards figcaption span{
+     margin: 0;
+     font-size: 14px;
+     color: #555;
+}
+
+input[type="text"]{
+    width: 40%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    position: relative;
+    top: -150px;
+    margin-left: 300px;
+}
+
